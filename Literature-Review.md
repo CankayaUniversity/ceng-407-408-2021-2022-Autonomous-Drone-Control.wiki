@@ -56,5 +56,7 @@ Our model, which will be formed as a result of our algorithm that will work with
 We will also include images of different objects in the test data, and in this way, the error rate of the trained model against incorrect images will show how the model will behave against different objects. Our accuracy rate will be determined as a result of the tests we perform with the test data.
 
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/wiki_1.PNG)
 
+                                    Figure 1: YOLO Architecture
 
