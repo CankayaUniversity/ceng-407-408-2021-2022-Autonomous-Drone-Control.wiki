@@ -1,27 +1,27 @@
-## CONTENTS
+# CONTENTS
 
 * [ÖZET](ÖZET)
 * [ABSTRACT](ABSTRACT)
 * [INTRODUCTION](INTRODUCTION)
-* [WORK PART](WORK PART)
+* WORK PART
 * [CONCLUSION](CONCLUSION)
 * [REFERENCES](REFERENCES)
 
 
 
-**ÖZET**
+## ÖZET
 
 Son yıllarda drone teknolojisi birçok alanda kendini göstermektedir. Örneğin gazetecilik ve televizyon dünyasında, kargo dağıtımında, tarımda, acil yardım durumlarında havada giden droneları görmek artık imkansız değil. Dronelar insansız hava araçlarıdır. Drone; pervane, motor, gövde ve uçuş kontrol kartı gibi parçaların birleştirilmiş halidir. Biz de yapay zeka ve görüntü işleme teknolojilerini kullanarak dronun otomasyonunu sağlayacağız. Böylece daha önceden tanımlanan engelleri algılayıp hedefe ulaşabilecek. Aynı zamanda, bir kırılma olduğunda en az maaliyetle hemen durumun çözülmesini, güvenlik sorunlarının minimumda tutulmasını ve engellere hızlı tepki verebilmesini sağlayacağız. Bu literatür araştırmamızda bu konu hakkında daha önceden yapılmış olan projelerden, kendi projemizi nasıl yapacağımızdan, karşımıza çıkabilecek problemlerden ve onların çözümlerinden bahsediyoruz.
 Anahtar Kelimeler: Drone, Yapay Zeka ve Görüntü İşleme
 
 
-**ABSTRACT**
+## ABSTRACT
 
 In recent years, drone technology shows itself in many areas. For example, it is no longer impossible to see drones flying in the air in the world of journalism and show, cargo distribution, agriculture, and emergency situations. Drones are unmanned aerial vehicles. It consists of components such as propeller, engine, body and flight control board. We will also automate the drone by using artificial intelligence and image processing technologies. Thus, it will be able to detect previously defined obstacles and reach the target. At the same time, we will ensure that when a break occurs, the situation is resolved promptly with the least cost, security issues are kept to a minimum, and the ability to react quickly to obstacles.  In this literature review, we mention about the projects that have been done before on this subject, how we will do our own project, the problems that we may encounter and their solutions.
 Keywords: Drone, Artificial Intelligence and Image Processing
 
 
-## **1. INTRODUCTION**
+## INTRODUCTION
 
 
 Drones are known as Unmanned Aerial Vehicles(UAV) with the name used in the technological field [1]. Drones are robots that can be controlled by remote control or fly automatically under the control of various software added to their embedded systems. Drones, which were used only to provide security in the military field in the past, are now used in many various and useful areas such as transportation, camera shots and fire extinguishing. Drones can perform tasks assigned to them, such as taking off, landing, and flying from one place to another, through a remote controller. These controllers can communicate with the drone using radio waves [2].
@@ -30,9 +30,9 @@ The aim of this study is to develop obstacle recognition skills for unmanned aer
 
 In our Literature Review Report, we have Work Part containing Drone Preparation, Image Processing with Deep Neural Network Model and Ensuring that the software created with Image Processing and Deep Artificial Neural Network Model communicates with Pixhawk to automatically fly from desired locations. It also includes some of the problems that we may encounter during the project and their solutions. Finally, there is the conclusion part, where we evaluate the results of all our studies.
 
-## 2. WORK PART
+## WORK PART
 
-**2.1. Drone Preparation**
+### 2.1. Drone Preparation
 
 It is the preparation phase of the test drone. Based on our research, we chose a drone that will be multicopter style [3]. In order to carry out the tests easily, to repair the drone at an affordable cost in the massacres, to make it ready for flight again, and to reduce the security problems, it is considered to build a small, 20-30 cm diameter, quadcopter-style drone with 5-7 inch propellers.
 We are planning to build a quadcopter-style drone [4], which is the system that gives commands to the motor that provide the balance of the flying device by processing the information coming from the gyro and these sensors through the software running on its processor.
@@ -43,7 +43,7 @@ It is planned to create the structure of the UART communication system by having
 It is considered to use Linux Ubuntu operating system on Jetson Xavier as the operating system. The Pixhawk autopilot can communicate with standard 50 hertz motor drivers, but it is planned to increase motor driver communication to 400 hertz to make the drone respond faster.
 The images taken from the camera will be processed by Jetson using image processing and artificial intelligence and the guidance information obtained from this processing will be quickly transferred to the Pixhawk autopilot via the UART, and the Pixhawk autopilot will be able to fly with automatic responses at 400 hertz. The image processing model with the artificial neural network on our Jetson board is explained in the next phase.
 
-**2.2. Image Processing with Deep Neural Network Model**
+### 2.2. Image Processing with Deep Neural Network Model
 
 
 According to our research, first, a data set will be created with the images of the objects to be detected by the drone. This dataset creation process will be done with photographs of objects taken from different angles. The created dataset will not be a complete training set to be tested later, 80% of this dataset will be reserved for training and 20% for testing [8]. 
@@ -96,7 +96,6 @@ An N x N filter is determined according to the matrices of the images. The featu
 
 
 
-
 **ReLU**
 
 ReLU (Rectified Linear Unit) is a nonlinear function that operates as f(x) = max(0,x) [15]. So, if the relu function takes – it will output 0, if it takes + it will output that value itself. ReLU, whose main purpose is to get rid of negative values, has a very important position in CNNs. Nonlinear functions such as ReLU, tanh and sigmoid are used to prevent our model from learning negative values or not being able to grasp some features due to these negative values [14].
@@ -107,26 +106,32 @@ ReLU (Rectified Linear Unit) is a nonlinear function that operates as f(x) = max
 Max Pooling is done to reduce the size of images with high dimensions without losing their properties [15]. Max Pooling is done by sliding over our W x H sized image with an N x N matrix. During this process, the highest value within a region of the size of our N x N max pooling matrix is determined as the new pixel value and other values are not used. Using a value directly belonging to the image without deriving a new value also prevents the image from being corrupted. Feature extraction takes place thanks to these processes.
 
 
-
-**Fully Connected Layer:**
+**Fully Connected Layer**
 
 Our matrix, which reaches up to the Fully Connected layer, is turned into rows by the Flattening process [2]. Values in rows are considered as Input Layer. Our neural network model has 3 stages as Input, Hidden and Output Layers.
 (Input Layer – Hidden Layer – Output Layer)
 Input Layer takes the incoming data in rows as input and transfers it to the hidden layers. Input layer node value * hidden layer node value gives the number of connections. The values coming to the Hidden Layer are connected to the Output Layer according to the output state we want. We will have outputs according to the number of objects we have determined in our project, plus the absence of any of these objects. We will have as many connections as hidden layer node value * output layer node value. The values we will end up with will be the object name or the absence of the object. As soon as the object is detected, our drone will react accordingly.
 
 
-**2.3. Ensuring that the software created with Image Processing and Deep Artificial Neural Network Model communicates with Pixhawk to automatically fly from desired locations**
+
+
+### 2.3. Ensuring that the software created with Image Processing and Deep Artificial Neural Network Model communicates with Pixhawk to automatically fly from desired locations
 
 
 We are planning to develop the image processing and artificial neural network application, which we will develop based on the research we have done, in a structure that can process the image coming from the camera at 20 fps and make decisions at 20 hertz accordingly. In this way, it is aimed to process the frames as soon as they come from the camera and transfer the information accordingly. If the processor were on the ground, there would be several hundred milliseconds of delay due to RF (radio frequency) transmit and receive delays. But since the processor is on the drone, communication will take place via Jetson Xavier to UART, and from UART to autopilot at a baud rate of 115,200 via cables without RF (radio frequency) delay, so the drone will be able to react as quickly as possible. Considering that the drone can reach speeds of over 60 km/h, this minimum delay is very important in order to avoid problems. The system will make decisions with an accuracy of over 90 percent in each frame, and when the second frame arrives, it will work with 90 percent plus the remaining ninety percent of the ten percent, that is, 99 percent in total and with 3rd and 4th frames, this accuracy rate will increase much more [16]. We will test the system with many flight trials and we will be able to observe the accuracy rate. We will continue to work by updating the image processing and artificial neural network algorithms in case of potential problems and accelerating them if necessary [17].
 
 
-## **CONCLUSION**
+
+
+## CONCLUSION
 
 As a result, the aim of this study is to develop possible obstacle models for drones by using Image Processing and Artificial Intelligence techniques and to enable the drones to pass these obstacles with autopilot and reach the target location. According to the results of our research, we will use CNN, Image Processing computer programming sub-branches, PyCharm IDE, LabelIMG, Cloud GPU programs and YOLO reference algorithm method. We will use TensorFlow, Keras, OpenCV, NumPy libraries for this project. A low confidence score in object detection is seen as a potential problem. A possible solution for the related problem is to expand the dataset and add different angles to the visuals.
 
 
-**## REFERENCES**
+
+
+
+## REFERENCES
 
 
 [1] About UAVs [Online]. Available:
