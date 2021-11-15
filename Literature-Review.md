@@ -58,5 +58,182 @@ We will also include images of different objects in the test data, and in this w
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/wiki_1.PNG)
 
-                                    Figure 1: YOLO Architecture
+                                            Figure 1: YOLO Architecture
+
+
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/wiki_2.PNG)
+
+                                            Figure 2: CNN Architecture
+
+
+
+
+
+
+**CNN (Convolutional Neural Networks)**
+
+ First used in its modern form in 1990, CNN is a class of artificial neural networks most commonly used for image analysis in deep learning. Because CNN uses ReLU as activation, there can be a large number of data in the nerve and learning can take place without burden. CNN consists of basic foundation. These are Convolutional Layer - Pooling Layer - Fully Connected (FC) Layer.
+
+
+
+**Convolutional Layer**
+
+Our images in the training data have dimensions W x H x 3. W: width H: height 3: RGB (Red Green Blue) (Red Green Blue) value.
+W x H in the images represents a matrix. Each cell of this matrix represents a pixel. This pixel has an RGB value. This value is between 0-255.
+An N x N filter is determined according to the matrices of the images. The feature map of the image is created by sliding this filter over the image according to the Stride value (slip variable). This process is repeated many times with different filters. In this way, according to the attribute map, the object's color, corner, protrusion, etc. information is extracted.
+
+
+
+
+**ReLU**
+
+ReLU (Rectified Linear Unit) is a nonlinear function that operates as f(x) = max(0,x) [15]. So, if the relu function takes – it will output 0, if it takes + it will output that value itself. ReLU, whose main purpose is to get rid of negative values, has a very important position in CNNs. Nonlinear functions such as ReLU, tanh and sigmoid are used to prevent our model from learning negative values or not being able to grasp some features due to these negative values [14].
+
+
+**Max Pooling**
+
+Max Pooling is done to reduce the size of images with high dimensions without losing their properties [15]. Max Pooling is done by sliding over our W x H sized image with an N x N matrix. During this process, the highest value within a region of the size of our N x N max pooling matrix is determined as the new pixel value and other values are not used. Using a value directly belonging to the image without deriving a new value also prevents the image from being corrupted. Feature extraction takes place thanks to these processes.
+
+
+
+**Fully Connected Layer:**
+
+Our matrix, which reaches up to the Fully Connected layer, is turned into rows by the Flattening process [2]. Values in rows are considered as Input Layer. Our neural network model has 3 stages as Input, Hidden and Output Layers.
+(Input Layer – Hidden Layer – Output Layer)
+Input Layer takes the incoming data in rows as input and transfers it to the hidden layers. Input layer node value * hidden layer node value gives the number of connections. The values coming to the Hidden Layer are connected to the Output Layer according to the output state we want. We will have outputs according to the number of objects we have determined in our project, plus the absence of any of these objects. We will have as many connections as hidden layer node value * output layer node value. The values we will end up with will be the object name or the absence of the object. As soon as the object is detected, our drone will react accordingly.
+
+
+**2.3. Ensuring that the software created with Image Processing and Deep Artificial Neural Network Model communicates with Pixhawk to automatically fly from desired locations**
+
+
+We are planning to develop the image processing and artificial neural network application, which we will develop based on the research we have done, in a structure that can process the image coming from the camera at 20 fps and make decisions at 20 hertz accordingly. In this way, it is aimed to process the frames as soon as they come from the camera and transfer the information accordingly. If the processor were on the ground, there would be several hundred milliseconds of delay due to RF (radio frequency) transmit and receive delays. But since the processor is on the drone, communication will take place via Jetson Xavier to UART, and from UART to autopilot at a baud rate of 115,200 via cables without RF (radio frequency) delay, so the drone will be able to react as quickly as possible. Considering that the drone can reach speeds of over 60 km/h, this minimum delay is very important in order to avoid problems. The system will make decisions with an accuracy of over 90 percent in each frame, and when the second frame arrives, it will work with 90 percent plus the remaining ninety percent of the ten percent, that is, 99 percent in total and with 3rd and 4th frames, this accuracy rate will increase much more [16]. We will test the system with many flight trials and we will be able to observe the accuracy rate. We will continue to work by updating the image processing and artificial neural network algorithms in case of potential problems and accelerating them if necessary [17].
+
+
+## **CONCLUSION**
+
+As a result, the aim of this study is to develop possible obstacle models for drones by using Image Processing and Artificial Intelligence techniques and to enable the drones to pass these obstacles with autopilot and reach the target location. According to the results of our research, we will use CNN, Image Processing computer programming sub-branches, PyCharm IDE, LabelIMG, Cloud GPU programs and YOLO reference algorithm method. We will use TensorFlow, Keras, OpenCV, NumPy libraries for this project. A low confidence score in object detection is seen as a potential problem. A possible solution for the related problem is to expand the dataset and add different angles to the visuals.
+
+
+**## REFERENCES**
+
+
+[1] About UAVs [Online]. Available:
+
+https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle
+
+[Accessed 02/11/2021]
+
+
+[2] Study about Drone [Online]. Available:
+
+https://internetofthingsagenda.techtarget.com/definition/drone
+
+[Accessed 02/11/2021]
+
+
+[3] Study about “Attitude Control of Multicopter” [Online]. Available:
+
+https://core.ac.uk/download/pdf/295548558.pdf
+
+[Accessed 04/11/2021]
+
+
+[4] Study about “Building a Quadcopter with Arduino” [Online]. Available:
+
+ https://abis.bozok.edu.tr/indir.php?file_id=710
+
+ [Accessed 06/11/2021]
+
+[5] Jetson Xavier [Online]. Available:
+
+https://developer.nvidia.com/embedded/jetson-agx-xavier-developer-kit#:~:text=The%20NVIDIA%20Jetson%20AGX%20Xavier%20Developer%20Kit%20is%20the%20latest,drones%20and%20other%20autonomous%20machines
+
+[Accessed 06/11/2021]
+
+[6] About multicopters [Online]. Available:
+
+ https://www.dronedoktoru.com/multikopter-nedir.html
+
+[Accessed 06/11/2021]
+
+[7] How UART works [Online]. Available:
+
+https://herenkeskin.com/uart-nedir-ve-nasil-calisir/
+
+[Accessed 07/11/2021]
+
+
+[8] Shobhit Bhatnagar, “I Classification of Fashion Article Images using Convolutional Neural Networks,” 2017, Fourth International Conference on Image Information Processing (ICIIP)  [Online]. Available:
+
+https://ieeexplore.ieee.org/document/8313740
+
+[Accessed 08/11/2021]
+
+
+
+[9] Xia Zhao, “A novel three-dimensional object detection with the modified You Only Look Once method,” 2018, International Journal of Advanced Robotic Systems  [Online]. Available:
+
+https://journals.sagepub.com/doi/full/10.1177/1729881418765507
+
+[Accessed 08/11/2021]
+
+
+[10] Daniel Pestana, “A Full Featured Configurable Accelerator for Object Detection with YOLO, “ 2021, IEEE  [Online]. Available:
+
+https://ieeexplore.ieee.org/document/9435338
+
+[Accessed 09/11/2021]
+
+
+[11] About YOLO algorithm [Online]. Available:
+
+https://medium.com/deep-learning-turkiye/yolo-algoritmas%C4%B1n%C4%B1-anlamak-290f2152808f
+
+[Accessed 09/11/2021]
+ 
+[12] About YOLO algorithm [Online]. Available:
+
+https://www.youtube.com/watch?v=vRqSO6RsptU
+
+[Accessed 10/11/2021] 
+
+
+[13] You Only Look Once: Unified, Real-Time Object Detection [Online]. Available:
+
+https://arxiv.org/pdf/1506.02640.pdf
+
+[Accessed 10/11/2021] 
+
+
+[14] About Residual blocks — Building blocks of ResNet [Online]. Available:
+
+https://towardsdatascience.com/residual-blocks-building-blocks-of-resnet-fd90ca15d6ec 
+
+[Accessed 11/11/2021]
+
+
+[15] Convolutional Neural Network (CNN)  [Online]. Available:
+
+https://medium.com/@tuncerergin/convolutional-neural-network-convnet-yada-cnn-nedir-nasil-calisir-97a0f5d34cad
+
+[Accessed 11/11/2021]
+ 
+[16]  Smart Autopilot Drone System for Surface Surveillance and Anomaly Detection via Customizable Deep Neural Network  [Online]. Available:
+
+https://www.researchgate.net/publication/338529296_Smart_Autopilot_Drone_System_for_Surface_Surveillance_and_Anomaly_Detection_via_Customizable_Deep_Neural_Network
+
+[Accessed 12/11/2021]
+
+
+[17] Detection of a Moving UAV Based on Deep Learning-Based Distance Estimation  [Online]. Available:
+
+https://www.mdpi.com/2072-4292/12/18/3035/htm
+
+[Accessed 13/11/2021]
+
+
+
+
+
 
