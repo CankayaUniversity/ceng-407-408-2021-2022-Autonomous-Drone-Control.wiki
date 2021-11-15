@@ -15,10 +15,13 @@ Son yıllarda drone teknolojisi birçok alanda kendini göstermektedir. Örneği
 Anahtar Kelimeler: Drone, Yapay Zeka ve Görüntü İşleme
 
 
+
 ## ABSTRACT
 
 In recent years, drone technology shows itself in many areas. For example, it is no longer impossible to see drones flying in the air in the world of journalism and show, cargo distribution, agriculture, and emergency situations. Drones are unmanned aerial vehicles. It consists of components such as propeller, engine, body and flight control board. We will also automate the drone by using artificial intelligence and image processing technologies. Thus, it will be able to detect previously defined obstacles and reach the target. At the same time, we will ensure that when a break occurs, the situation is resolved promptly with the least cost, security issues are kept to a minimum, and the ability to react quickly to obstacles.  In this literature review, we mention about the projects that have been done before on this subject, how we will do our own project, the problems that we may encounter and their solutions.
 Keywords: Drone, Artificial Intelligence and Image Processing
+
+
 
 
 ## INTRODUCTION
@@ -30,7 +33,10 @@ The aim of this study is to develop obstacle recognition skills for unmanned aer
 
 In our Literature Review Report, we have Work Part containing Drone Preparation, Image Processing with Deep Neural Network Model and Ensuring that the software created with Image Processing and Deep Artificial Neural Network Model communicates with Pixhawk to automatically fly from desired locations. It also includes some of the problems that we may encounter during the project and their solutions. Finally, there is the conclusion part, where we evaluate the results of all our studies.
 
+
+
 ## WORK PART
+
 
 ### 2.1. Drone Preparation
 
@@ -42,6 +48,7 @@ The communication between Jetson and Pixhawk autopilot is planned to be done wit
 It is planned to create the structure of the UART communication system by having 8 bits of data as the UART communication protocol, selecting the parity bit, selecting 1 stop bit and selecting the timeout values and applying these values to both Jetson Xavier and Pixhawk autopilot.
 It is considered to use Linux Ubuntu operating system on Jetson Xavier as the operating system. The Pixhawk autopilot can communicate with standard 50 hertz motor drivers, but it is planned to increase motor driver communication to 400 hertz to make the drone respond faster.
 The images taken from the camera will be processed by Jetson using image processing and artificial intelligence and the guidance information obtained from this processing will be quickly transferred to the Pixhawk autopilot via the UART, and the Pixhawk autopilot will be able to fly with automatic responses at 400 hertz. The image processing model with the artificial neural network on our Jetson board is explained in the next phase.
+
 
 ### 2.2. Image Processing with Deep Neural Network Model
 
@@ -115,6 +122,7 @@ Input Layer takes the incoming data in rows as input and transfers it to the hid
 
 
 
+
 ### 2.3. Ensuring that the software created with Image Processing and Deep Artificial Neural Network Model communicates with Pixhawk to automatically fly from desired locations
 
 
@@ -123,9 +131,13 @@ We are planning to develop the image processing and artificial neural network ap
 
 
 
+
+
 ## CONCLUSION
 
 As a result, the aim of this study is to develop possible obstacle models for drones by using Image Processing and Artificial Intelligence techniques and to enable the drones to pass these obstacles with autopilot and reach the target location. According to the results of our research, we will use CNN, Image Processing computer programming sub-branches, PyCharm IDE, LabelIMG, Cloud GPU programs and YOLO reference algorithm method. We will use TensorFlow, Keras, OpenCV, NumPy libraries for this project. A low confidence score in object detection is seen as a potential problem. A possible solution for the related problem is to expand the dataset and add different angles to the visuals.
+
+
 
 
 
