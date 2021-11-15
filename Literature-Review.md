@@ -1,11 +1,11 @@
 # CONTENTS
 
-* [ÖZET](ÖZET)
-* [ABSTRACT](ABSTRACT)
-* [INTRODUCTION](INTRODUCTION)
-* WORK PART
-* [CONCLUSION](CONCLUSION)
-* [REFERENCES](REFERENCES)
+* [ÖZET](#Özet)
+* [ABSTRACT](#abstract)
+* [INTRODUCTION](#introduction)
+* [WORK PART](#work-part)
+* [CONCLUSION](#conclusion)
+* [REFERENCES](#references)
 
 
 
