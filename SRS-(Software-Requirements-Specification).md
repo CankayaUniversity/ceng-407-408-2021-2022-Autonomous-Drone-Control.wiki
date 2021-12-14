@@ -153,6 +153,7 @@ The drone is an expensive system. In addition, it can accelerate very quickly, g
 **3.1.2. Hardware Interface**
 
 Required equipment is below:
+
 ●	A gimbal camera with high resolution, UART communication, and high FPS.
 
 ●	High performance minicomputer with UART communication, camera input, CUDA and CuDNN features
@@ -199,6 +200,34 @@ Use Case:
 
 •	Exit
 
+**Diagram:**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/srs_1.PNG)
+
+                Figure 1: Profile Management - Use Case
+
+**Brief Explanation:**
+
+In our system, users cannot enter the system directly, users must be authorized. The use of drones is not legally open to everyone, people who have officially obtained the UAV0-UAV1 authorization certificate can use the drone. Users and passwords will be given to those who receive the authorization certificate and know how to use the system, so they will be able to change the settings of the system and use the system and log out whenever they would like.
+
+**Step-by-Step Explanation:**
+
+1.	Anyone can start computer software.
+2.	Only authorized and qualified officials can log in to the system with a username and password.
+3.	The authorized user can change the system settings.
+4.	The user can log out of the system at any time when the usage is over.
+
+**3.2.2 Settings Menu - Use Case:**
+
+	Use Case:
+
+•	Setting up a roadmap with waypoints
+
+•	Setting waypoints heights
+
+•	Adjusting drone speed
+
+•	Exit
 
 
 
