@@ -229,9 +229,35 @@ In our system, users cannot enter the system directly, users must be authorized.
 
 •	Exit
 
+**Diagram:**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/srs_2.PNG)
+
+         Figure 2: Settings Menu - Use Case
+
+**Brief Explanation:**
+
+With the settings, the user will be able to set the roadmap from google map. It will be able to determine from where and from which points the drone will pass. The drone will be able to adjust its speed. Height and speed adjustments can be made separately for the desired road parts, and the drone will not be active according to these new settings without sending these settings to the drone via telemetry. The user will be able to log out of the computer software at any time.
+
+**Step-by-step explanation:**
+
+1.	The user sets up the roadmap by creating waypoints on the map.
+2.	User sets the height of waypoints; each waypoint can be at separate height.
+3.	User sets the drone speed. Standard drone can set speed or set speed separately for each path section.
+4.	The user can log out of the computer software at any time.
 
 
+**3.2.3 Detected Object Pass - Use Case**
 
+Use Case:
+
+•	Setting how many meters before objects change path
+•	Setting the transition of objects to the right, left, through or over
+•	Setting how many meters to pass objects
+•	Setting how many meters after passing objects to enter the defined path again
+•	Exit
+
+**Diagram:**
 
 
 
