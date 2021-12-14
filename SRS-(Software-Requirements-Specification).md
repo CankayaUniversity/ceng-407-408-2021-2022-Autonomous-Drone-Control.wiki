@@ -67,6 +67,8 @@ CONTENTS:
 4.REFERENCES
 
 
+
+
 Figures List:
 
 Figure 1: Profile Management - Use Case
@@ -76,6 +78,8 @@ Figure 2: Settings Menu - Use Case
 Figure 3: Detected Object Pass - Use Case
 
 Figure 4: Usage Menu - Use Case
+
+
 
 ## 1.INTRODUCTION
 
@@ -98,9 +102,13 @@ As a result, accident incidents will decrease, new drone technologies will be pa
 ### 1.4 Glossary
 
 CNN: Convolutional Neural Networks
+
 YOLO: You Only Look Once
+
 ReLU:  Rectified Linear Unit
+
 GCU: Ground Control Unit [UAV ground control station (UAV – Unmanned aerial vehicles)]
+
 
 ### 1.5 Documental Overview
 
@@ -191,7 +199,9 @@ We will develop an automatic flying drone as a prototype. We will use the open s
 ### 3.2 Functional Requirements
 
 **3.2.1 Profile Management - Use Case:**
+
 Use Case:
+
 •	Start computer software
 
 •	Enter username / password
@@ -252,9 +262,13 @@ With the settings, the user will be able to set the roadmap from google map. It 
 Use Case:
 
 •	Setting how many meters before objects change path
+
 •	Setting the transition of objects to the right, left, through or over
+
 •	Setting how many meters to pass objects
+
 •	Setting how many meters after passing objects to enter the defined path again
+
 •	Exit
 
 **Diagram:**
@@ -270,24 +284,115 @@ Objects will be recognized in the system we train with artificial neural network
 **Step-by-step Explanation:**
 
 1.	According to the speed and size of the drone, how many meters before the objects should change the path, is adjusted.
+
 2.	According to the speed and size of the drone, it is set that it should pass from the right, left, inside or over the objects.
+
 3.	According to the speed and size of the drone, how many meters to pass the objects, is adjusted.
+
 4.	According to the speed and size of the drone, how many meters it will enter the defined path after passing the objects, is adjusted.
+
 5.	Exit from system after all settings.
 
 
 **3.2.4 Usage Menu - Use Case**
 
 	Use Case:
+
 •	Send settings to drone
+
 •	Launch drone
+
 •	Send the new settings to the drone if necessary.
+
 •	Pause
+
 •	Land
+
 •	Take off
+
 •	Continue
+
 •	Finish the mission
 
 **Diagram:**
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/srs_4.PNG)
+
+           Figure 4: Usage Menu - Use Case
+
+**Brief Explanation:**
+
+The settings made for the drone are sent to the drone via telemetry and the drone starts, so that the drone automatically takes off and starts to go according to the roadmap. The drone travels completely automatically, so the user cannot make extra directions. When the drone encounters the objects in the data set while on the path, it applies the transition protocol defined for that object from that object (from the right, left, under, inside). When it encounters an object that is not in the dataset, it applies the defined transition procedure for the objects that are not in the dataset. At any time, new settings are sent to the drone via telemetry, and as soon as these settings are sent, the new settings become active and the drone moves according to these settings. The user can pause the mission at any time so that the drone waits in the air, can land the drone at any time, take off and resume the mission at any time. The user can finish the task at any time, or if this command is not given until the drone finishes the task, the task will be completed automatically. When the mission is over, the drone will automatically land. If the user exits the computer software during the mission, the drone will finish the mission and land. After landing, GCU and drone are turned off.
+
+**Step-by-step Explanation:**
+
+1.	The settings are sent to the drone via telemetry.
+2.	The command to start the drone mission is given from the computer.
+3.	The drone automatically takes off and starts to go according to the roadmap.
+4.	When the drone encounters an object in the dataset, it completes the previously defined transit protocol for that object.
+5.	When the drone encounters an object that is not in the dataset, it completes the previously defined transition protocol for the object that is not in this dataset.
+6.	The user can send the new settings to the drone via telemetry at any time, so that the new settings are active and the drone continues to fly with these settings.
+7.	The user can pause, land, take off at any time. Then he can resume the task.
+8.	The mission ends and the drone automatically lands.
+9.	GCU and drone are turned off.
+
+### 3.3 Performance Requirements
+
+The requirements of the minicomputer that we will use for image processing and artificial neural network, are below:
+
+1.	8 GB 128-bit LPDDR4x 59,7 GB/sec RAM or equivalent
+2.	384 Core NVIDIA Volta™ GPU Equipped with 48 Tensor Cores or equivalent
+3.	6-core NVIDIA Carmel Arm® v8.2 64-bit CPU or equivalent
+4.	7-Way VLIW Image Processor or equivalent
+
+### 3.4 Software System Features
+
+**3.4.1. Portability**
+
+The project will be able to work with open-source autopilots and autopilots with the appropriate SDK. Therefore, it can be transferred to most different drones on the market. It can be used not only for aircraft, but also for land and submarine vehicles.
+
+**3.4.2. Performance**
+
+•	Each picture (frame) in the image taken from the camera will transmitted through the image processing software in 0.05 seconds.
+
+•	The received images will be transmitted through deep learning software within 0.04 seconds.
+
+•	It will be transferred to autopilot in 0.05 seconds.
+
+•	Image processing, deep learning, communication and autopilot software will run for a frame in a total of 0.14 seconds.
+
+
+**3.4.3. Availability**
+
+Our device will have two modes, semi-autonomous and fully autonomous. Thanks to these modes, the flight can be used completely automatically or with control assistance.
+
+**3.4.4. Adaptability**
+
+The image processing and artificial intelligence software and hardware used on the device are compatible to work with different autopilot hardware.
+
+**3.4.5. Scalability**
+
+The system has no scalability requirements.
+
+### 3.5. Security Requirements
+
+Since drones pose a danger to humans and animals by impact and system tests will be carried out, there should be no living being in the environment.
+
+
+## 4.REFERENCES
+
+[1] https://arxiv.org/abs/1804.02767 
+
+[2] https://medium.com/deep-learning-turkiye/yolo-algoritmas%C4%B1n%C4%B1-anlamak-290f2152808f 
+
+[3] https://www.youtube.com/watch?v=vRqSO6RsptU 
+
+[4] https://towardsdatascience.com/residual-blocks-building-blocks-of-resnet-fd90ca15d6ec
+ 
+[5] https://en.wikipedia.org/wiki/Residual_neural_network	
+
+[6] https://stackoverflow.com/questions/58594235/yolo-training-yolo-with-own-dataset 
+
+[7] https://ieeexplore.ieee.org/document/9435338
 
 
