@@ -259,6 +259,35 @@ Use Case:
 
 **Diagram:**
 
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/srs_3.PNG)
 
+         Figure 3: Detected Object Pass - Use Case
+
+**Brief Explanation:**
+
+Objects will be recognized in the system we train with artificial neural network and image processing algorithms. These settings are made on this menu for testing how close the drone should pass to objects and for drones of different sizes and different speeds.
+
+**Step-by-step Explanation:**
+
+1.	According to the speed and size of the drone, how many meters before the objects should change the path, is adjusted.
+2.	According to the speed and size of the drone, it is set that it should pass from the right, left, inside or over the objects.
+3.	According to the speed and size of the drone, how many meters to pass the objects, is adjusted.
+4.	According to the speed and size of the drone, how many meters it will enter the defined path after passing the objects, is adjusted.
+5.	Exit from system after all settings.
+
+
+**3.2.4 Usage Menu - Use Case**
+
+	Use Case:
+•	Send settings to drone
+•	Launch drone
+•	Send the new settings to the drone if necessary.
+•	Pause
+•	Land
+•	Take off
+•	Continue
+•	Finish the mission
+
+**Diagram:**
 
 
