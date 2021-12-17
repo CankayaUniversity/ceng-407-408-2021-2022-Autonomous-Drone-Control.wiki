@@ -2,67 +2,69 @@ CONTENTS:
 
 [1.INTRODUCTION](#1introduction)
 
-1.1 Goal
+* 1.1 Goal
 
-1.2 Project Scope
+* 1.2 Project Scope
 
-1.3 Advantages
+* 1.3 Advantages
 
-1.4 Glossary
+* 1.4 Glossary
 
-1.5 Documental Overview
+* 1.5 Documental Overview
 
 [2.GENERAL DESCRIPTION](#2-general-description)
 
-2.1 Product Perspective (Product Features) 
+* 2.1 Product Perspective (Product Features) 
 
-2.2 Drone Preparation
+* 2.2 Drone Preparation
 
-2.3. Artificial Neural Network Model & Image Processing Methodology
+* 2.3. Artificial Neural Network Model & Image Processing Methodology
 
-2.4. Artificial Neural Network & Image Processing Algorithm Result - Drone Steering with Autopilot
+* 2.4. Artificial Neural Network & Image Processing Algorithm Result - Drone Steering with Autopilot
 
-2.5 Restrictions
+* 2.5 Restrictions
 
-2.6 Risks
+* 2.6 Risks
 
 [3. SYSTEM REQUIREMENTS ](#3-system-requirements)
 
-3.1. External Interface Requirements
+* 3.1. External Interface Requirements
 
 		3.1.1. User Interface
 
-		3.1.2. Hardware Interface
+	    3.1.2. Hardware Interface
 
 		3.1.3. Software Interface
 
 		3.1.4. Communication Interfaces
+***
 
-3.2 Functional Requirements
 
-3.2.1 Profile Management - Use Case
+* 3.2 Functional Requirements
 
-3.2.2 Settings Menu - Use Case
+* 3.2.1 Profile Management - Use Case
 
-3.2.3 Detected Object Pass - Use Case
+* 3.2.2 Settings Menu - Use Case
 
-3.2.4 Usage Menu - Use Case
+* 3.2.3 Detected Object Pass - Use Case
 
-3.3 Performance Requirements
+* 3.2.4 Usage Menu - Use Case
 
-3.4 Software System Features
+* 3.3 Performance Requirements
 
-3.4.1. Portability
+* 3.4 Software System Features
 
-3.4.2. Performance
+* 3.4.1. Portability
 
-3.4.3. Availability
+* 3.4.2. Performance
 
-3.4.4. Adaptability
+* 3.4.3. Availability
 
-3.4.5. Scalability
+* 3.4.4. Adaptability
 
-3.5. Security Requirements
+* 3.4.5. Scalability
+
+* 3.5. Security Requirements
 
 [4.REFERENCES](#4references)
 
