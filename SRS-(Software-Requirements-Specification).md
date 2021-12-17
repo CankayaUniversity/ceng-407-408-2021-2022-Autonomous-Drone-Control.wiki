@@ -37,32 +37,31 @@ CONTENTS:
 		3.1.3. Software Interface
 
 		3.1.4. Communication Interfaces
-***
 
 
 * 3.2 Functional Requirements
 
-      *3.2.1 Profile Management - Use Case
+       3.2.1 Profile Management - Use Case
 
-      *3.2.2 Settings Menu - Use Case
+       3.2.2 Settings Menu - Use Case
 
-      *3.2.3 Detected Object Pass - Use Case
+       3.2.3 Detected Object Pass - Use Case
 
-      *3.2.4 Usage Menu - Use Case
+       3.2.4 Usage Menu - Use Case
 
 * 3.3 Performance Requirements
 
 * 3.4 Software System Features
 
-      *3.4.1. Portability
+       3.4.1. Portability
 
-      *3.4.2. Performance
+       3.4.2. Performance
 
-      *3.4.3. Availability
+       3.4.3. Availability
 
-      *3.4.4. Adaptability
+       3.4.4. Adaptability
 
-      *3.4.5. Scalability
+       3.4.5. Scalability
 
 * 3.5. Security Requirements
 
