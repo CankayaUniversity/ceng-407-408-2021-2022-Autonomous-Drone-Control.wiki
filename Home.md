@@ -1,5 +1,5 @@
 
- ## __**ADVISOR**__
+ ## __**Advisor**__
 [Ahmet COŞAR](https://unis.cankaya.edu.tr/akademisyen/340/Ahmet-Cosar)
 ## Team Members
 [Songül Meryem ÖZBİLEN](https://github.com/smerii)           201711048
