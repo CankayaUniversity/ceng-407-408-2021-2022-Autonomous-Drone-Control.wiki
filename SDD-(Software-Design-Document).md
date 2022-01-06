@@ -138,7 +138,7 @@
 
  **2.2 Decomposite Diagram**
 
- ![decompositediagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/DecompositeDiagram.png)   
+ ![decompositediagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/DecompositeDiagram_.png)   
   
          Figure 2: Decomposite Diagram
 
