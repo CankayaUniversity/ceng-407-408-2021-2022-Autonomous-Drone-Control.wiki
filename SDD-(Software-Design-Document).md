@@ -33,19 +33,19 @@
 
  * 3.1 Image Processing Software       
 
-    *3.1.1 Aruco Marker   
+    * 3.1.1 Aruco Marker   
 
  * 3.2. Artificial Intelligence Software    
 
-     *3.2.1 Dataset 
+     * 3.2.1 Dataset 
 
-     *3.2.2 CNN  
+     * 3.2.2 CNN  
 
  * 3.3 Autopilot Software 
 
-      *3.3.1 Limitation 
+      * 3.3.1 Limitation 
        
-      *3.3.2 Task Command             
+      * 3.3.2 Task Command             
 
  **4. REFERENCES**
 
@@ -82,7 +82,7 @@
 
 
 
-## **1. INTRODUCTION**
+## 1. INTRODUCTION**
 
 **1.1 Purpose**
 
