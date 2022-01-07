@@ -1,13 +1,13 @@
 
- **Table of Contents** 
+ # Table of Contents
 
- **1.INTRODUCTION**
+ ## 1.INTRODUCTION**
 
 ###  1.1 Purpose
 
- * 1.2 Scope 
+### 1.2 Scope 
 
- * 1.3 Glossary 
+### 1.3 Glossary 
 
  * 1.4 Overview of Document
 
