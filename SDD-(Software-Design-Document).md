@@ -95,16 +95,16 @@
 
 
 
- **1.3 Glossary**
+### 1.3 Glossary
 
  ![glossary](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/Glossary.png)
 
- **1.4 Overview of Document**
+### 1.4 Overview of Document
 
  In this document, the integration process of artificial intelligence and image processing algorithms into an unmanned aerial vehicle and the process of gaining the ability to perform missions are explained.
  It is aimed to turn deep learning methods into software, to take matrix calculations on images as inputs in accordance with deep learning methods, and to calculate the outputs to be obtained by means of software. It is our ultimate goal that the device gains the ability to perform autonomous missions by transmitting the outputs to be obtained from image processing or artificial intelligence algorithms, which will work in harmony with each other, to the autopilot software.
 
- **1.5 Motivation**
+### 1.5 Motivation
 
  Artificial intelligence, which has rapidly increased in popularity in our country and in the world and adapted to people's lives very quickly, unmanned aerial vehicles that revolutionized the history of the world war, and our interest in image processing technology, which is an indispensable element of these two fields, played a key role in our participation in such multi-engineering work. At the same time, we, as senior students of Çankaya University Computer Engineering, who have adopted the ideal of carrying our country further than all the countries of the world in technological developments, are motivated to carry the name of our school and our country to the top.
 
@@ -114,7 +114,7 @@
  And finally, autopilot technology, which is fully task-oriented and fully automatic, is the most basic element of unmanned vehicles. The combination of autopilot, artificial intelligence and image processing will pave the way for the emergence of a product that will minimize human loss. And we will be proud of the emergence of this product.
 
 
-## **2. Software Architecture**
+## 2. Software Architecture
  In order to change the motion directions of the unmanned aerial vehicle, the photograph data of the selected objects will be read with the image processing software. Information about the pixel details of the photos will be taken as input to the artificial intelligence algorithm. As a result of the model formed, learning outcomes will be obtained. Objects will be detected according to the learning outcomes. The distance information of the detected object will be transmitted to the autopilot software via the communication protocol with the image processing algorithm. According to the information he received, the autopilot will provide the movements of the unmanned aerial vehicle.
  1. The selected objects will be run on an independent device and will be learned by a deep learning algorithm.
  2. Continuous pixel information of video images will be taken in real time.
@@ -128,7 +128,7 @@
 
 
 
- **2.1 Class Diagram**
+### 2.1 Class Diagram
   
  ![classdiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/ClassDiagram.png)
 
@@ -136,13 +136,13 @@
 
 
 
- **2.2 Decomposite Diagram**
+### 2.2 Decomposite Diagram
 
  ![decompositediagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/DecompositeDiagram_.png)   
   
          Figure 2: Decomposite Diagram
 
- **2.3 Data Flow Diagram**
+### 2.3 Data Flow Diagram
 
  **2.3.1 Level 0 of DFD**
  				
@@ -152,27 +152,27 @@
  	
            Figure 3: Level 0 of DFD 
   
- **2.3.1 Level 1 of DFD**
+ **2.3.2 Level 1 of DFD**
 
   ![dfdlvl1](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/Dfd_Level1.png)
 
            Figure 4: Level 1 of DFD
 
- **2.4 Activity Diagram**
+### 2.4 Activity Diagram
 
 
  ![activitydiagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/ActivityDiagram.png)
 
            Figure 5: Activity Diagram
 
- **2.5 Sequence Diagram**
+### 2.5 Sequence Diagram
 
   ![sequencediagram](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/SequenceDiagram.png)
 
            Figure 6: Sequence Diagram
 
 
-## **3.USE CASE REALIZATIONS**
+## 3.USE CASE REALIZATIONS
 
  ![softwarestructure](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/SoftwareStructure.png)         
 
@@ -184,7 +184,7 @@
 
 
 
- **3.1 Image Processing software**
+### 3.1 Image Processing software
 
  It will be used to determine the location, distance and distinguishing features of the object. It will be ensured that the features of the objects are transmitted as input to the artificial intelligence algorithm at the pixel level. With some filters to be used, the distinguishing features on the image will be determined.
 
@@ -192,7 +192,7 @@
 
  A standard size object that will be used in pixel cm conversion to determine the distance information of the object and to be calibrated for the first time.
 
- **3.2 Artificial Intelligence Software**
+### 3.2 Artificial Intelligence Software
 
  It is the software that will be used in the formation of the learning algorithm and the learned model. This software uses the CNN structure, which is one of the deep neural network models, and puts the inputs into various linear algebraic equations and gives learning output according to the result obtained.
 
@@ -206,7 +206,7 @@
  Convolutional Neural Networks (CNN) is a class of artificial neural networks most commonly used for image analysis in deep learning. Because CNN uses ReLU as activation, there can be a large number of data in the nerve and learning can take place without burden.
 
 
- **3.3 Autopilot software**
+### 3.3 Autopilot software
 
  It is software that enables unmanned vehicles to perform autonomous or semi-autonomous tasks.
 
@@ -228,7 +228,8 @@
 
          Figure 9: Mission Planner Do Mission 
 
- ## **4. REFERENCES**
+
+## 4. REFERENCES
 
  [1] About UAVs [Online]. Available:
  https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle 
