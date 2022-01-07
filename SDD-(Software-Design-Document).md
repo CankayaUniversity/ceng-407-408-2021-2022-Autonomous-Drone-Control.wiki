@@ -13,7 +13,7 @@
 
  * 1.5 Motivation
 
- ## 2.SOFTWARE ARCITECTURE
+ **2.SOFTWARE ARCITECTURE**
 
  * 2.1 Class Diagram 
 
@@ -21,33 +21,33 @@
 
  * 2.3 Data Flow Diagram 
 
-          2.3.1 Level 0 of DFD 
+    *2.3.1 Level 0 of DFD 
 
-          2.3.2 Level 1 of DFD  
+    *2.3.2 Level 1 of DFD  
 
  * 2.4 Activity Diagram   
 
  * 2.5 Sequence Diagram 
 
- ## 3. USE CASE REALIZATIONS 
+ **3. USE CASE REALIZATIONS**
 
  * 3.1 Image Processing Software       
 
-         3.1.1 Aruco Marker   
+    *3.1.1 Aruco Marker   
 
  * 3.2. Artificial Intelligence Software    
 
-         3.2.1 Dataset 
+     *3.2.1 Dataset 
 
-         3.2.2 CNN  
+     *3.2.2 CNN  
 
  * 3.3 Autopilot Software 
 
-         3.3.1 Limitation 
+      *3.3.1 Limitation 
        
-         3.3.2 Task Command             
+      *3.3.2 Task Command             
 
-##  4. REFERENCES
+ **4. REFERENCES**
 
 
 
