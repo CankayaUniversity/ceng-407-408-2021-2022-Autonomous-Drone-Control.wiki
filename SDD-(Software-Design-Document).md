@@ -21,9 +21,9 @@
 
  * 2.3 Data Flow Diagram 
 
-    *2.3.1 Level 0 of DFD 
+    * 2.3.1 Level 0 of DFD 
 
-    *2.3.2 Level 1 of DFD  
+    * 2.3.2 Level 1 of DFD  
 
  * 2.4 Activity Diagram   
 
