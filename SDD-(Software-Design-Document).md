@@ -82,13 +82,13 @@
 
 
 
-## 1. INTRODUCTION**
+## 1. INTRODUCTION
 
-**1.1 Purpose**
+### 1.1 Purpose
 
  By making use of image processing and artificial intelligence software, it is aimed that the unmanned aerial vehicle detects certain objects and transmits information to the autopilot and completes its movement by avoiding the objects fully / semi-autonomously. In this way, the unmanned aerial vehicles, which are rapidly becoming widespread today, are fully automated according to the task, eliminating the human factor and minimizing the risks.
 
-**1.2 Scope**
+### 1.2 Scope
 
  Unmanned aerial vehicles that can perform fully automatic missions, especially in military areas, are a very important need. Meeting this need will reduce the loss of people to almost zero in the military defence of countries.
  Drones have become popular in recent years and have started to be used in almost every field that will benefit humanity in this regard. People from all over the world, students, academics, private and public sectors continue to launch new projects and new products related to drones. Despite being one of the fastest-growing areas of technology, drone technology has its own shortcomings. One of the most important of these is safe flight with object recognition. Drones cause the most accidents by crashing into objects while moving. They can crash into electricity poles, trees, hilly and mountainous places, buildings, and even more people, cars, etc. In addition, the delay in the use of drone technology near the ground (control patrols in factories, controls between buildings, close-up automatic drone commercials, etc.) is due to the inability of drones to fly safely in these areas due to crashes. Various technologies are being considered as solutions to these issues, and the implementation of object recognition algorithms on the drone that we are planning to do and the project of providing automatic path control according to objects is one of the most important steps that can be taken in this regard.
