@@ -1,0 +1,1 @@
+[https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/CENG_407_Presentation.pptx](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/CENG_407_Presentation.pptx)
