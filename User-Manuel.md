@@ -3,7 +3,7 @@
 Following all steps in this url.
 https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit 
 
- 
+ ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/jetson.jpg)
 
 Jetson nano run with Linux OS Ubuntu Desktop. So all steps that we follow should be in computer that is with Linux OS. 
 
