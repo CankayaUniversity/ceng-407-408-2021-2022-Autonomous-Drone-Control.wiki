@@ -19,7 +19,7 @@ make qt5py3
 python3 labelImg.py
 python3 labelImg.py [IMAGE_PATH] [PRE-DEFINED CLASS FILE]
 
- 
+ ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/label%C4%B1mg.png)
 
 ## YOLO
 create model with custom dataset
