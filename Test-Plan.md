@@ -198,7 +198,133 @@ https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Con
 ![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/11.PNG)
 
 
+## 6.3 	Autopilot Software Tests (AST)
+### 6.3.1 SDK Test for Simulation (AST.STS)
 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/12.PNG)
+
+### 6.3.2 Autopilot Flight Test (AST.AFT)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/13.PNG)
+
+
+### 6.3.3 SDK Test for Simulation (AST.STS)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/14.PNG)
+
+### 6.3.4 Direction Test of Motors (AST.DTM)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/15.PNG)
+
+### 6.3.5 Calibration Test of Gyroscope (AST.CTG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/16.PNG)
+
+### 6.3.6 Compass Calibration Test (AST.COMCT)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/17.PNG)
+
+### 6.3.7 Controller Calibration Test (AST.CCT)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/18.PNG)
+
+
+# 7.Detailed Test Cases
+
+## 7.1 CV_ST.ODT.FPS.01
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/19.PNG)
+
+## 7.2 CV_ST.ODT.AC.02 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/20.PNG)
+
+## 7.3 CV_ST.ODT.DS.03 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/21.PNG)
+
+## 7.4 CV_ST.ODT.CD.04 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/22.PNG)
+
+## 7.5 CV_ST.CAT.01
+ 
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/23.PNG)
+
+## 7.6 HT.SPT.01
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/24.PNG)
+
+## 7.7 HT.FST.01
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/25.PNG)
+
+## 7.8 HT.BHT.01
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/26.PNG)
+
+## 7.9 HT.VT.01 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/27.PNG)
+
+## 7.10 HT.FTT.01  
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/28.PNG)
+
+## 7.11 HT.CT.01
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/29.PNG)
+
+## 7.12 HT.GT.01
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/30.PNG)
+
+## 7.13 AST.STS_CRAT.01
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/31.PNG)
+
+## 7.14 AST.STS_ATT
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/32.PNG)
+
+## 7.15 AST.STS_CRTDD
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/33.PNG)
+
+## 7.16 AST.AFT_PID
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/34.PNG)
+
+## 7.17 AST.AFT_SDK
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/35.PNG)
+
+## 7.18 AST.DTM 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/36.PNG)
+
+## 7.19 AST.CTG 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/37.PNG)
+
+## 7.20 AST.COMCT 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/38.PNG)
+
+## 7.20 AST.CCT 
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/39.PNG)
+
+
+# 8.TEST RESULTS
+## 8.1 Individual Test Results
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/40.PNG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/41.PNG)
+
+![](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Autonomous-Drone-Control/blob/main/42.PNG)
 
 
 
